@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #172033;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 38px;
+}
+
+/* Input section */
+
+.task-input {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 16px;
+    border: 2px solid #dce2ec;
+    border-radius: 10px;
+    font-size: 17px;
+    outline: none;
+}
+
+.task-input input:focus {
+    border-color: #2563eb;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#addTaskBtn {
+    background: #2563eb;
+    color: white;
+}
+
+/* Statistics */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #f0f4f9;
+    padding: 24px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.stat-card h3 {
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: #2563eb;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Filters */
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filters button {
+    background: #e2e8f0;
+    color: #172033;
+}
+
+.filters button.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Task cards */
+
+#taskList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.empty-message {
+    background: #f7f9fc;
+    padding: 22px;
+    border-radius: 10px;
+    color: #64748b;
+    text-align: center;
+}
+
+.task-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px;
+    background: #f7f9fc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow-wrap: anywhere;
+}
+
+.task-title {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.task-title.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.task-status {
+    font-size: 13px;
+    color: #d97706;
+}
+
+.task-status.completed {
+    color: #16a34a;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.complete-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.edit-btn {
+    background: #64748b;
+    color: white;
+}
+
+/* Daily Motivation */
+
+.quote-section {
+    margin-top: 32px;
+    padding: 28px;
+    text-align: center;
+    background: #eff6ff;
+    border-radius: 12px;
+}
+
+.quote-section h2 {
+    color: #1d4ed8;
+    margin-bottom: 15px;
+}
+
+#quoteText {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+#quoteAuthor {
+    color: #64748b;
+    font-style: italic;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .task-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .task-actions {
+        flex-wrap: wrap;
+    }
+
+}
